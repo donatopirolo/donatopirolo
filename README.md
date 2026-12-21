@@ -21,6 +21,6 @@ Faccio SEO dal 2012; oggi lavoro in Dexa – Web & Communication Agency.
 - **AI search**: presenza in AI Overviews e negli assistenti, entità, dati strutturati
 - **Automazioni**: agenti AI, Python e API, con le decisioni prese da una persona
 
-## Dove trovarmi
+## Contatti e link
 
 [Progetti e percorso](https://donatopirolo.github.io/) · [Sito](https://donatopirolo.dev/) · [LinkedIn](https://www.linkedin.com/in/donatopirolo) · [Contatti](https://donatopirolo.dev/contatti/)
