@@ -1,41 +1,50 @@
-<a href="https://donatopirolo.dev/"><img src="img/copertina.webp" width="100%" alt="Donato Pirolo, Technical SEO &amp; AI Specialist: SEO tecnica, AI search e automazioni"></a>
+# Ciao, sono Donato Pirolo 👋
 
-# Donato Pirolo: SEO tecnica, AI search e automazioni
+Technical SEO & AI Specialist a Bologna. Mi occupo di SEO tecnica e AI search, e costruisco con gli agenti AI le automazioni che uso ogni giorno.
 
-Sono un **Technical SEO & AI Specialist** di Bologna. Faccio SEO dal 2012, oggi lavoro in Dexa – Web & Communication Agency e costruisco le automazioni SEO che uso.
+🌐 [donatopirolo.dev](https://donatopirolo.dev/) · 📁 [donatopirolo.github.io](https://donatopirolo.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/donatopirolo) · ✉️ [Scrivimi](https://donatopirolo.dev/contatti/)
 
-*Technical SEO and AI search specialist based in Bologna, Italy. I build the SEO automations I use.*
+---
 
-## Progetti SEO e AI
+### Di cosa mi occupo
 
-<a href="https://www.osservatorioseo.com/"><img src="img/osservatorioseo.webp" width="270" alt="OsservatorioSEO: notizie SEO e modifiche alla documentazione di Google"></a>
-<a href="https://italiaincammino.com/"><img src="img/italia-in-cammino.webp" width="270" alt="Italia in Cammino: circa 300 sentieri con tracce GPX e mappe"></a>
-<a href="https://donatopirolo.dev/"><img src="img/donatopirolo-dev.webp" width="270" alt="donatopirolo.dev: note ed esperimenti SEO con i dati per rifarli"></a>
+Faccio SEO dal 2012: ho iniziato con l’e-commerce di famiglia, oggi lavoro in Dexa – Web & Communication Agency. Seguo audit tecnici, indicizzazione, analisi dei log, Core Web Vitals e migrazioni, e studio come AI Overviews e assistenti AI leggono e citano i siti. La parte ripetitiva la automatizzo, le decisioni restano a me.
 
-- **[OsservatorioSEO](https://www.osservatorioseo.com/)** raccoglie ogni mattina le notizie SEO e AI, le riassume in italiano e segnala quando Google modifica la sua documentazione. In Python, con GitHub Actions e Cloudflare Pages: [guarda il codice](https://github.com/donatopirolo/osservatorioseo).
-- **[Italia in Cammino](https://italiaincammino.com/)** è un sito di trekking di cui curo ricerca, contenuti, SEO e performance, con flussi AI dalla traccia GPX alla pubblicazione.
-- **[donatopirolo.dev](https://donatopirolo.dev/)** raccoglie le mie note ed esperimenti su SEO tecnica e AI search.
+### Progetti
 
-## SEO tecnica e AI search: su cosa lavoro
+- 📰 **[OsservatorioSEO](https://www.osservatorioseo.com/)**: notizie SEO e AI riassunte ogni mattina, con un avviso quando Google modifica la sua documentazione ([codice](https://github.com/donatopirolo/osservatorioseo))
+- 🥾 **[Italia in Cammino](https://italiaincammino.com/)**: circa 300 schede di sentieri con tracce GPX e mappe
+- 🧪 **[Lab](https://donatopirolo.dev/lab/)**: esperimenti SEO che su un sito cliente non farei
 
-| SEO tecnica | AI search (GEO) | Automazioni SEO |
-|---|---|---|
-| Scansione e indicizzazione | AI Overviews e assistenti AI | Agenti AI e server MCP |
-| Analisi dei log del server | Entità e knowledge graph | Python e API |
-| Core Web Vitals | Dati strutturati Schema.org | Audit e keyword research |
-| Migrazioni e architettura | Traffico che arriva dalle AI | Report e controlli |
+### Strumenti
 
-## Come uso gli agenti AI nella SEO
+**SEO**
+![Screaming Frog](https://img.shields.io/badge/-Screaming%20Frog-6DB33F?style=flat-square)
+![SEOZoom](https://img.shields.io/badge/-SEOZoom-1B6AC9?style=flat-square)
+![Semrush](https://img.shields.io/badge/-Semrush-FF642D?style=flat-square&logo=semrush&logoColor=white)
+![Ahrefs](https://img.shields.io/badge/-Ahrefs-054ADA?style=flat-square)
+![DataForSEO](https://img.shields.io/badge/-DataForSEO-2B2F77?style=flat-square)
 
-**Capire → Analizzare → Scegliere → Scrivere → Controllare → Report**
+**Dati e misurazione**
+![Search Console](https://img.shields.io/badge/-Search%20Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
+![GA4](https://img.shields.io/badge/-GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Tag Manager](https://img.shields.io/badge/-Tag%20Manager-246FDB?style=flat-square&logo=googletagmanager&logoColor=white)
+![BigQuery](https://img.shields.io/badge/-BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/-Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/-Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
 
-> Automatizzo solo quello che saprei rifare a mano: se non conosci il lavoro, l’errore dell’automazione non lo vedi.
+**AI e automazione**
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/-ChatGPT-10A37F?style=flat-square)
+![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Perplexity](https://img.shields.io/badge/-Perplexity-1FB8CD?style=flat-square&logo=perplexity&logoColor=white)
+![Server MCP](https://img.shields.io/badge/-Server%20MCP-141414?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 
-## Esperimenti SEO in corso e conclusi
+**Sviluppo**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/-Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-- [Un’alberatura nuova fa indicizzare le pagine che Google ha scartato?](https://donatopirolo.dev/lab/restyling-e-alberatura-incidono-indicizzazione/) 60 giorni dal 19 dicembre 2026.
-- [Cosa fa Google se la home finisce in 301 su un altro sito?](https://donatopirolo.dev/lab/home-reindirizzata-per-scherzo/) 39 giorni di redirect, da aprile a giugno 2026.
-
-## Contatti
-
-[Progetti e percorso](https://donatopirolo.github.io/) · [Chi sono](https://donatopirolo.dev/chi-sono/) · [LinkedIn](https://www.linkedin.com/in/donatopirolo) · [Instagram](https://www.instagram.com/donatopirolo/) · [Scrivimi](https://donatopirolo.dev/contatti/)
+📍 Bologna, Italia &nbsp;|&nbsp; 🗣️ Italiano (madrelingua), inglese tecnico
