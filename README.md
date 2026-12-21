@@ -1,26 +1,41 @@
-# Donato Pirolo
+<a href="https://donatopirolo.dev/"><img src="img/copertina.webp" width="100%" alt="Donato Pirolo, Technical SEO &amp; AI Specialist: SEO tecnica, AI search e automazioni"></a>
 
-**Technical SEO & AI Specialist · Bologna**
+# Donato Pirolo: SEO tecnica, AI search e automazioni
 
-Lavoro su SEO tecnica e AI search, e costruisco le automazioni che uso.
-Faccio SEO dal 2012; oggi lavoro in Dexa – Web & Communication Agency.
+Sono un **Technical SEO & AI Specialist** di Bologna. Faccio SEO dal 2012, oggi lavoro in Dexa – Web & Communication Agency e costruisco le automazioni SEO che uso.
 
 *Technical SEO and AI search specialist based in Bologna, Italy. I build the SEO automations I use.*
 
-## Progetti
+## Progetti SEO e AI
 
-| Progetto | Cosa fa |
-|---|---|
-| [OsservatorioSEO](https://www.osservatorioseo.com/) ([codice](https://github.com/donatopirolo/osservatorioseo)) | Raccoglie ogni mattina le notizie SEO e AI, le riassume in italiano e segnala quando Google modifica la sua documentazione. Python, GitHub Actions, Cloudflare Pages. |
-| [Italia in Cammino](https://italiaincammino.com/) | Circa 300 schede di sentieri con tracce GPX e mappe, con flussi AI dalla traccia alla pubblicazione. |
-| [donatopirolo.dev](https://donatopirolo.dev/) | Note ed esperimenti su SEO tecnica e AI search, con i dati per rifare ogni prova. |
+<a href="https://www.osservatorioseo.com/"><img src="img/osservatorioseo.webp" width="270" alt="OsservatorioSEO: notizie SEO e modifiche alla documentazione di Google"></a>
+<a href="https://italiaincammino.com/"><img src="img/italia-in-cammino.webp" width="270" alt="Italia in Cammino: circa 300 sentieri con tracce GPX e mappe"></a>
+<a href="https://donatopirolo.dev/"><img src="img/donatopirolo-dev.webp" width="270" alt="donatopirolo.dev: note ed esperimenti SEO con i dati per rifarli"></a>
 
-## Su cosa lavoro
+- **[OsservatorioSEO](https://www.osservatorioseo.com/)** raccoglie ogni mattina le notizie SEO e AI, le riassume in italiano e segnala quando Google modifica la sua documentazione. In Python, con GitHub Actions e Cloudflare Pages: [guarda il codice](https://github.com/donatopirolo/osservatorioseo).
+- **[Italia in Cammino](https://italiaincammino.com/)** è un sito di trekking di cui curo ricerca, contenuti, SEO e performance, con flussi AI dalla traccia GPX alla pubblicazione.
+- **[donatopirolo.dev](https://donatopirolo.dev/)** raccoglie le mie note ed esperimenti su SEO tecnica e AI search.
 
-- **SEO tecnica**: scansione, indicizzazione, log del server, Core Web Vitals, migrazioni
-- **AI search**: presenza in AI Overviews e negli assistenti, entità, dati strutturati
-- **Automazioni**: agenti AI, Python e API, con le decisioni prese da una persona
+## SEO tecnica e AI search: su cosa lavoro
 
-## Contatti e link
+| SEO tecnica | AI search (GEO) | Automazioni SEO |
+|---|---|---|
+| Scansione e indicizzazione | AI Overviews e assistenti AI | Agenti AI e server MCP |
+| Analisi dei log del server | Entità e knowledge graph | Python e API |
+| Core Web Vitals | Dati strutturati Schema.org | Audit e keyword research |
+| Migrazioni e architettura | Traffico che arriva dalle AI | Report e controlli |
 
-[Progetti e percorso](https://donatopirolo.github.io/) · [Sito](https://donatopirolo.dev/) · [LinkedIn](https://www.linkedin.com/in/donatopirolo) · [Contatti](https://donatopirolo.dev/contatti/)
+## Come uso gli agenti AI nella SEO
+
+**Capire → Analizzare → Scegliere → Scrivere → Controllare → Report**
+
+> Automatizzo solo quello che saprei rifare a mano: se non conosci il lavoro, l’errore dell’automazione non lo vedi.
+
+## Esperimenti SEO in corso e conclusi
+
+- [Un’alberatura nuova fa indicizzare le pagine che Google ha scartato?](https://donatopirolo.dev/lab/restyling-e-alberatura-incidono-indicizzazione/) 60 giorni dal 19 dicembre 2026.
+- [Cosa fa Google se la home finisce in 301 su un altro sito?](https://donatopirolo.dev/lab/home-reindirizzata-per-scherzo/) 39 giorni di redirect, da aprile a giugno 2026.
+
+## Contatti
+
+[Progetti e percorso](https://donatopirolo.github.io/) · [Chi sono](https://donatopirolo.dev/chi-sono/) · [LinkedIn](https://www.linkedin.com/in/donatopirolo) · [Instagram](https://www.instagram.com/donatopirolo/) · [Scrivimi](https://donatopirolo.dev/contatti/)
