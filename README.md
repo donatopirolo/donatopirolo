@@ -2,7 +2,7 @@
 
 Technical SEO & AI Specialist a Bologna. Mi occupo di SEO tecnica e AI search, e costruisco con gli agenti AI le automazioni che uso ogni giorno.
 
-🌐 [donatopirolo.dev](https://donatopirolo.dev/) · 📁 [donatopirolo.github.io](https://donatopirolo.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/donatopirolo) · ✉️ [Scrivimi](https://donatopirolo.dev/contatti/)
+🌐 [donatopirolo.dev](https://donatopirolo.dev/) · 📁 [donatopirolo.github.io](https://donatopirolo.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/donatopirolo) · ▶️ [YouTube](https://www.youtube.com/@DonatoPirolo) · 📸 [Instagram](https://www.instagram.com/donatopirolo/) · ✉️ [Scrivimi](https://donatopirolo.dev/contatti/)
 
 ---
 
