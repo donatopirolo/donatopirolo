@@ -1,8 +1,8 @@
 # Ciao, sono Donato Pirolo 👋
 
-Technical SEO & AI Specialist a Bologna. Mi occupo di SEO tecnica e AI search, e costruisco con gli agenti AI le automazioni che uso ogni giorno.
+SEO & AI Search Specialist a Bologna. Mi occupo di SEO tecnica e AI search, e costruisco con gli agenti AI le automazioni che uso ogni giorno.
 
-🌐 [donatopirolo.dev](https://donatopirolo.dev/) · 📁 [donatopirolo.github.io](https://donatopirolo.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/donatopirolo) · ▶️ [YouTube](https://www.youtube.com/@DonatoPirolo) · 📸 [Instagram](https://www.instagram.com/donatopirolo/) · ✉️ [Scrivimi](https://donatopirolo.dev/contatti/)
+🌐 [donatopirolo.dev](https://donatopirolo.dev/) · 📁 [donatopirolo.github.io](https://donatopirolo.github.io/) · 📄 [CV in PDF](https://donatopirolo.github.io/cv-donato-pirolo.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/donatopirolo) · ▶️ [YouTube](https://www.youtube.com/@DonatoPirolo) · 📸 [Instagram](https://www.instagram.com/donatopirolo/) · ✉️ [Scrivimi](https://donatopirolo.dev/contatti/)
 
 ---
 
